@@ -1,0 +1,31 @@
+body {
+    direction: rtl;
+}
+.title {
+    text-align: center;
+}
+.name {
+    text-align: center;
+}
+div {
+    min-height: 10px;
+    box-sizing: border-box;
+}
+.image {
+    width: 250px;
+    height: 250px;
+    display: block;
+    margin:0 50px;
+}
+a {
+    margin: 100px calc((93% /2 )) ;
+    width: 7%;
+    height: 5%;
+    padding-top: 5px;
+    display: block;
+    text-align: center;
+    background-color: green;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
